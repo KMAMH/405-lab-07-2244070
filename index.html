@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lab-07-2244070</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+  <div class="container">
+    <h1>Unsplash Image Gallery</h1>
+
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search for images..." />
+      <button id="searchBtn">Search</button>
+      <button id="randomBtn">Random</button>
+
+      <!-- Method selector: choose XHR / Fetch Promises / Fetch Async -->
+      <label for="methodSelect">Method:</label>
+      <select id="methodSelect">
+        <option value="async">Fetch (Async/Await)</option>
+        <option value="promise">Fetch (Promises)</option>
+        <option value="xhr">XMLHttpRequest (XHR)</option>
+      </select>
+    </div>
+
+    <div id="gallery" aria-live="polite"></div>
+
+    <button id="showMoreBtn">Show More</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
